@@ -82,4 +82,4 @@ $$\ddot{\theta} + \frac{1}{L}\ddot{x}\cos\theta + \frac{g}{L}\sin\theta = 0$$
 TI MSP430G2553 · Embedded C · Discrete PID Control · Euler–Lagrange Dynamics · SolidWorks · CNC Lathe · 3D Printing · KiCad · MATLAB/Simulink · I2C / UART · Python · PySerial · Matplotlib
 ```[cite: 13, 22, 35]
 
-Ya que le des **`Commit changes`**, solo te falta regresar a tu perfil de GitHub, dar clic en **`Customize your pins`** y fijar **`3dof-rrr-robotic-manipulator`** y **`active-electromagnetic-suspension`**. Avísame cuando los tengas fijados para pasar a redactar tu primer mensaje de InMail en inglés para reclutadores en EE. UU.
+
